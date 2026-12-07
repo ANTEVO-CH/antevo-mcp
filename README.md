@@ -36,6 +36,7 @@
 - [FAQ](#faq)
 - [Privacy and support](#privacy-and-support)
 - [Security](#security)
+- [Credits](#credits)
 - [License](#license)
 
 ## The servers
@@ -161,6 +162,17 @@ Yes. The free trademark name check also runs on the web, with no account, at [an
 ## Security
 
 Report a vulnerability privately to **contact@antevo.ch** — see [SECURITY.md](SECURITY.md).
+
+## Credits
+
+- **[God's Eye View](https://godseyeview.ai/)** by Bilawal Sidhu and Halfpixel ([github.com/bilawalsidhu/gods-eye-view](https://github.com/bilawalsidhu/gods-eye-view), MIT). Three things in Antevo come from it:
+  - the map you can move around inside the chat, which the Executive Brief connector draws beside `get_world_events`, built after seeing how God's Eye View draws its globe there;
+  - our flight feed from [adsb.lol](https://adsb.lol), found through its `DATA_SOURCES.md`;
+  - the GPS-interference reading in our briefs, which follows its GNSS-integrity method, with the grid and score after [GPSJAM](https://gpsjam.org).
+
+  No code of theirs is copied. God's Eye View is not made by Antevo and does not endorse it.
+- **Satellite pictures**: contain modified Copernicus Sentinel data, credited on every picture.
+- **Base map**: [Natural Earth](https://www.naturalearthdata.com).
 
 ## License
 
